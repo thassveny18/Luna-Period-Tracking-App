@@ -1,0 +1,6 @@
+{
+  "name": "Luna - Wellness Journal",
+  "description": "An elegant, personal, and rhythmic cycle tracker and lunar wellness journal, designed to keep you in sync with your body.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
